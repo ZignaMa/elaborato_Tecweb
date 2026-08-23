@@ -1,0 +1,9 @@
+/*obsoleto per fase iniziale */
+img {
+    width: 50px;
+    height: 50px;
+}
+
+body > main > article > header, body > main > article > section {
+    background-color: aquamarine;
+}
