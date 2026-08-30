@@ -12,6 +12,7 @@ require 'template/skeleton.php';
 
 ?>
 <!-- http://localhost/progetto_tec_web/src/index.php -->
+<!-- da portatile usa http://localhost/progetto_tec_web/elaborato_Tecweb/src/login.php -->
 <!-- admin.test@local -->
 <!-- AdminPass123! -->
 <!-- creare marcoZ@daje con mail zignani0@gmail.com pasw: 1111 -->
